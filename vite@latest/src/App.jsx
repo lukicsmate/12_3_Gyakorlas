@@ -1,6 +1,7 @@
 import './App.css'
 import TextInput from './component/TextInput.jsx'
 import CheckBoxInput from './component/CheckBoxInput.jsx'
+import SelectInput from './component/SelectInput.jsx'
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <>
       <TextInput />
       <CheckBoxInput />
+      <SelectInput />
     </>
   )
 }
